@@ -1,0 +1,133 @@
+# Proyecto: Sitio Web de Mundológico — Agencia de Automatización con IA y Empleados AI
+
+## Contexto
+Desarrolla un sitio web profesional y moderno para **Mundológico**, una agencia especializada en **automatización inteligente** mediante **Make.com**, **Monday.com** y **tecnologías de Inteligencia Artificial**.  
+El sitio debe comunicar el concepto diferencial de **“Empleados AI”**, una fuerza laboral digital que trabaja 24/7 para optimizar los procesos empresariales.
+
+El resultado debe ser una **landing page principal** completamente funcional, con estructura modular escalable en **Next.js versión 14**, optimizada para rendimiento, SEO y visualmente alineada con la identidad de marca de Mundológico.
+
+---
+
+## 🧩 Requisitos Técnicos
+
+- Framework: **Next.js 14** (no usar app router experimental)
+- Librerías:
+  - **Tailwind CSS** para estilos
+  - **Framer Motion** para animaciones
+  - **Lucide-react** para iconos
+- Tipografía:
+  - **Poppins** (títulos)
+  - **Inter** (cuerpo)
+- Paleta de colores:
+  - Azul #1E88E5 (primario)
+  - Verde #4CAF50 (secundario)
+  - Naranja #FF9800 (acento)
+  - Grises neutros #F5F7FA, #E4E7EB, #9AA5B1
+- Diseño **responsive** (mobile first)
+- **Optimización SEO**: títulos, metatags, estructura semántica, velocidad de carga
+- **Zero-shot focus**: landing page auto-contenida y de alto impacto visual
+- **Sin backend requerido**: el formulario puede ser estático
+
+---
+
+## 🧱 Estructura del Sitio
+
+1. **Header**
+   - Logo de Mundológico
+   - Menú de navegación (Inicio, Servicios, Empleados AI, Casos de Éxito, Contacto)
+   - Botón CTA destacado: “Agenda una consulta”
+
+2. **Hero Section**
+   - Título: `Automatización Inteligente y Empleados AI para tu Negocio`
+   - Subtítulo: `Transforma tus procesos con Make.com, Monday.com y tu equipo de Empleados AI`
+   - Breve descripción: `Integramos plataformas de automatización y IA para construir una fuerza laboral digital que trabaja por ti 24/7.`
+   - Botón CTA: “Descubre cómo funciona”
+   - Visual sugerido: imagen o animación de un flujo automatizado/dashboards IA
+
+3. **Sección Empleados AI**
+   - Título: “Conoce a tus Nuevos Empleados AI”
+   - Subtítulo: “La evolución natural de la automatización inteligente”
+   - Comparativa visual: “Asistentes AI vs Empleados AI”
+   - 2-3 tarjetas con casos de uso (Ventas, Operaciones, Marketing)
+   - CTA: “Descubre cómo implementarlos”
+
+4. **Sección Partners**
+   - Logos de Make.com, Monday.com y Google Cloud
+   - Badges o insignias de partner certificado
+
+5. **Propuesta de Valor**
+   - 4 tarjetas con beneficios clave:
+     - “Ahorra hasta 40 horas semanales con tu equipo de Empleados AI”
+     - “Integra todas tus herramientas en un solo flujo”
+     - “Decisiones basadas en datos en tiempo real”
+     - “Escalabilidad sin fricción para tu negocio”
+
+6. **Nuestro Proceso**
+   - Título: “Cómo trabajamos”
+   - Video embed (placeholder) o mockup animado
+   - 4-5 pasos con iconos → Diagnóstico, Diseño, Implementación, Capacitación, Soporte
+   - Animaciones con Framer Motion al hacer scroll
+
+7. **Servicios**
+   - Tarjetas para:
+     - Automatización con Make.com
+     - Implementación de Monday.com
+     - Integración Make + Monday
+     - Potenciación con IA
+     - **Empleados AI (nuevo servicio)**
+   - CTA global: “Explora nuestros servicios”
+
+8. **Casos de Éxito**
+   - 2-3 tarjetas con métricas destacadas (ahorro de tiempo, reducción de errores)
+   - CTA: “Ver más casos de éxito”
+
+9. **Formulario de Contacto**
+   - Campos: Nombre, Empresa, Email, Teléfono, Mensaje, Servicio de interés
+   - CTA: “Enviar mensaje”
+   - Validación básica (sin backend)
+
+10. **Footer**
+    - Enlaces rápidos: Inicio, Servicios, Casos de Éxito, Blog, Contacto
+    - Información de contacto + redes sociales
+    - Política de privacidad / Términos y condiciones
+    - Mini-newsletter input
+
+---
+
+## 🎨 Requerimientos de Diseño
+
+- Estilo **minimalista, profesional y tecnológico**
+- Espacios en blanco → legibilidad y claridad
+- **Efectos hover** en botones y tarjetas
+- **Animaciones de entrada y scroll** con Framer Motion
+- Iconografía coherente (lucide-react)
+- Imágenes o mockups de flujos de Make y Monday
+- Optimización para móvil y desktop
+- Uso de componentes reutilizables (Button, Card, SectionTitle, CTA, IconBlock)
+
+---
+
+## 📁 Entregables Esperados
+
+1. Estructura base del proyecto en **Next.js v14**
+2. Archivo **`TAREAS.md`** con un desglose detallado de todas las tareas necesarias:
+   - Setup del proyecto y dependencias
+   - Creación de componentes
+   - Implementación de secciones
+   - Estilos y animaciones
+   - Optimización SEO y accesibilidad
+3. **Componentes React** modulares y optimizados
+4. **Estilos** con Tailwind CSS
+5. **Animaciones** con Framer Motion
+6. **Formulario funcional** (sin backend)
+7. **Optimización de rendimiento y SEO**
+
+---
+
+## 🧭 Instrucción Final
+
+Comienza generando:
+1. La **estructura base del proyecto Next.js 14**, con páginas y componentes vacíos.  
+2. El archivo **`TAREAS.md`** con el desglose completo para implementar esta landing page.  
+3. Configura Tailwind CSS, tipografías (Poppins e Inter), y la paleta de colores según la identidad de Mundológico.
+
