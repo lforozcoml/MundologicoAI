@@ -6,6 +6,7 @@ interface CardProps {
   description: string
   image?: string
   icon?: ReactNode
+  features?: string[]
   cta?: {
     text: string
     onClick: () => void
@@ -19,6 +20,7 @@ export default function Card({
   description, 
   image, 
   icon, 
+  features,
   cta, 
   variant = 'default',
   className = ''
@@ -33,7 +35,7 @@ export default function Card({
       whileHover={{ y: -8, boxShadow: '0 20px 25px -5px rgba(0, 0, 0, 0.1)' }}
       transition={{ duration: 0.3 }}
       className={`bg-white rounded-xl shadow-lg p-6 h-full flex flex-col ${
-        isFeatured ? 'border-2 border-primary' : ''
+        isFeatured ? 'border-2 border-primary-blue' : ''
       } ${className}`}
     >
       {image && (
@@ -43,18 +45,31 @@ export default function Card({
       )}
       
       {icon && (
-        <div className="mb-4 text-primary">
+        <div className="mb-4 text-primary-blue">
           {icon}
         </div>
       )}
       
       <h3 className="text-xl font-heading font-semibold mb-3">{title}</h3>
-      <p className="text-gray-600 mb-4 flex-grow">{description}</p>
+      <p className="text-gray-600 mb-4">{description}</p>
+      
+      {features && features.length > 0 && (
+        <ul className="space-y-2 mb-4 flex-grow">
+          {features.map((feature, index) => (
+            <li key={index} className="flex items-center gap-2 text-sm text-gray-600">
+              <svg className="w-4 h-4 text-secondary flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
+              </svg>
+              {feature}
+            </li>
+          ))}
+        </ul>
+      )}
       
       {cta && (
         <button
           onClick={cta.onClick}
-          className="text-primary font-medium hover:text-blue-600 transition-colors inline-flex items-center gap-2"
+          className="text-primary-blue font-medium hover:text-primary-purple transition-colors inline-flex items-center gap-2"
         >
           {cta.text}
           <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">

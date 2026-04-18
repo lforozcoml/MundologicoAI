@@ -2,8 +2,11 @@ import { motion } from 'framer-motion'
 import { ArrowRight, Play } from 'lucide-react'
 import Button from '@/components/ui/Button'
 import AnimatedSection from '@/components/ui/AnimatedSection'
+import { useLanguage } from '@/lib/i18n/LanguageContext'
 
 export default function HeroSection() {
+  const { t } = useLanguage()
+  
   return (
     <section id="inicio" className="pt-32 pb-20 md:pt-40 md:pb-32 bg-gradient-to-br from-neutral-light to-white overflow-hidden">
       <div className="container-custom">
@@ -17,48 +20,43 @@ export default function HeroSection() {
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               transition={{ delay: 0.2 }}
-              className="inline-block px-4 py-2 bg-primary/10 text-primary rounded-full text-sm font-semibold mb-6"
+              className="inline-block px-4 py-2 bg-primary-blue/10 text-primary-blue rounded-full text-sm font-semibold mb-6"
             >
-              🚀 El futuro de la automatización empresarial
+              🚀 {t('hero.title')}
             </motion.div>
 
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-heading font-bold mb-6 leading-tight">
-              Automatización Inteligente y{' '}
-              <span className="text-gradient">Empleados AI</span>{' '}
-              para tu Negocio
+              {t('hero.title')}{' '}
+              <span className="text-gradient">{t('hero.makeMonday')}</span>
             </h1>
 
-            <h2 className="text-xl md:text-2xl text-gray-700 mb-6 font-medium">
-              Transforma tus procesos con Make.com, Monday.com y tu equipo de Empleados AI
-            </h2>
-
             <p className="text-lg text-gray-600 mb-8 leading-relaxed">
-              Integramos plataformas de automatización y IA para construir una fuerza laboral digital que trabaja por ti 24/7. Ahorra tiempo, reduce errores y escala tu negocio sin fricciones.
+              {t('hero.subtitle')}
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4">
-              <Button variant="primary" size="lg" icon={<ArrowRight size={20} />}>
-                Descubre cómo funciona
+              <Button variant="primary" size="lg" icon={<ArrowRight size={20} />} onClick={() => window.location.href = '#contacto'}>
+                {t('hero.cta')}
               </Button>
-              <Button variant="outline" size="lg" icon={<Play size={20} />}>
-                Ver demo
+              <Button variant="outline" size="lg" icon={<Play size={20} />} onClick={() => window.location.href = '#casos-exito'}>
+                {t('hero.secondaryCta')}
               </Button>
             </div>
 
             <div className="mt-12 flex items-center gap-8">
               <div>
-                <div className="text-3xl font-bold text-primary">40+</div>
-                <div className="text-sm text-gray-600">Horas ahorradas/semana</div>
+                <div className="text-3xl font-bold text-gradient">40+</div>
+                <div className="text-sm text-gray-600">{t('hero.stat1')}</div>
               </div>
               <div className="h-12 w-px bg-gray-300"></div>
               <div>
-                <div className="text-3xl font-bold text-primary">90%</div>
-                <div className="text-sm text-gray-600">Reducción de errores</div>
+                <div className="text-3xl font-bold text-gradient">90%</div>
+                <div className="text-sm text-gray-600">{t('hero.stat2')}</div>
               </div>
               <div className="h-12 w-px bg-gray-300"></div>
               <div>
-                <div className="text-3xl font-bold text-primary">24/7</div>
-                <div className="text-sm text-gray-600">Empleados AI activos</div>
+                <div className="text-3xl font-bold text-gradient">24/7</div>
+                <div className="text-sm text-gray-600">{t('hero.stat3')}</div>
               </div>
             </div>
           </motion.div>
@@ -78,8 +76,8 @@ export default function HeroSection() {
               <div className="bg-white rounded-2xl shadow-2xl p-8">
                 <div className="space-y-4">
                   <div className="flex items-center gap-3">
-                    <div className="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center">
-                      <div className="w-6 h-6 bg-primary rounded"></div>
+                    <div className="w-12 h-12 bg-primary-blue/10 rounded-lg flex items-center justify-center">
+                      <div className="w-6 h-6 bg-gradient-brand rounded"></div>
                     </div>
                     <div className="flex-1 h-4 bg-gray-200 rounded"></div>
                   </div>
@@ -99,8 +97,8 @@ export default function HeroSection() {
               </div>
             </motion.div>
 
-            <div className="absolute top-10 -right-10 w-64 h-64 bg-primary/20 rounded-full blur-3xl"></div>
-            <div className="absolute -bottom-10 -left-10 w-64 h-64 bg-secondary/20 rounded-full blur-3xl"></div>
+            <div className="absolute top-10 -right-10 w-64 h-64 bg-primary-blue/20 rounded-full blur-3xl"></div>
+            <div className="absolute -bottom-10 -left-10 w-64 h-64 bg-accent/20 rounded-full blur-3xl"></div>
           </AnimatedSection>
         </div>
       </div>

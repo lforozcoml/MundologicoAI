@@ -27,7 +27,7 @@ export default function IconBlock({
       transition={{ duration: 0.3 }}
       className={`flex ${isVertical ? 'flex-col items-center text-center' : 'flex-row items-start gap-4'} ${className}`}
     >
-      <div className={`${isVertical ? 'mb-4' : ''} text-primary`}>
+      <div className={`${isVertical ? 'mb-4' : ''} text-primary-blue`}>
         {icon}
       </div>
       

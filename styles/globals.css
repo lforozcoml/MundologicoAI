@@ -1,16 +1,19 @@
-@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Varela+Round&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@200;300;400;500;700;800;900&display=swap');
 @import "tailwindcss";
 
 @theme {
-  --color-primary: #1E88E5;
-  --color-secondary: #4CAF50;
-  --color-accent: #FF9800;
+  --color-primary: #23274C;
+  --color-primary-blue: #176BEC;
+  --color-primary-purple: #6F6DFB;
+  --color-secondary: #04BCA6;
+  --color-accent: #513EF5;
   --color-neutral-light: #F5F7FA;
   --color-neutral-medium: #E4E7EB;
   --color-neutral-dark: #9AA5B1;
   
-  --font-sans: 'Inter', sans-serif;
-  --font-heading: 'Poppins', sans-serif;
+  --font-sans: 'Tajawal', sans-serif;
+  --font-heading: 'Varela Round', sans-serif;
 }
 
 @layer base {
@@ -31,10 +34,18 @@
 
 @layer utilities {
   .text-gradient {
-    background: linear-gradient(to right, var(--color-primary), var(--color-secondary));
+    background: linear-gradient(135deg, var(--color-primary-blue), var(--color-primary-purple));
     background-clip: text;
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
+  }
+  
+  .bg-gradient-brand {
+    background: linear-gradient(135deg, var(--color-primary-blue), var(--color-primary-purple));
+  }
+  
+  .bg-gradient-secondary {
+    background: linear-gradient(135deg, var(--color-secondary), var(--color-accent));
   }
 
   .container-custom {

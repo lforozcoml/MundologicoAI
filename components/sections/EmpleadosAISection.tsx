@@ -3,22 +3,25 @@ import SectionTitle from '@/components/ui/SectionTitle'
 import Card from '@/components/ui/Card'
 import Button from '@/components/ui/Button'
 import AnimatedSection from '@/components/ui/AnimatedSection'
+import { useLanguage } from '@/lib/i18n/LanguageContext'
 
 export default function EmpleadosAISection() {
+  const { t } = useLanguage()
+  
   const empleados = [
     {
-      title: 'Empleado AI de Ventas',
-      description: 'Calificación automática de leads, seguimiento 24/7 de prospectos, envío de propuestas personalizadas y actualización de CRM en tiempo real.',
+      title: t('aiEmployees.sales.title'),
+      description: t('aiEmployees.sales.desc'),
       icon: <TrendingUp size={40} />,
     },
     {
-      title: 'Empleado AI de Operaciones',
-      description: 'Gestión inteligente de inventarios, procesamiento de pedidos automático, coordinación de logística y alertas proactivas de stock.',
+      title: t('aiEmployees.operations.title'),
+      description: t('aiEmployees.operations.desc'),
       icon: <Zap size={40} />,
     },
     {
-      title: 'Empleado AI de Marketing',
-      description: 'Publicación automatizada en redes sociales, análisis de métricas en tiempo real, segmentación de audiencias y optimización de campañas.',
+      title: t('aiEmployees.marketing.title'),
+      description: t('aiEmployees.marketing.desc'),
       icon: <Users size={40} />,
     },
   ]
@@ -27,58 +30,58 @@ export default function EmpleadosAISection() {
     <section id="empleados-ai" className="section-padding bg-white">
       <div className="container-custom">
         <SectionTitle
-          subtitle="La evolución de la automatización"
-          title="Conoce a tus Nuevos Empleados AI"
-          description="No son simples asistentes. Son empleados digitales completos que ejecutan tareas, toman decisiones y trabajan 24/7 para hacer crecer tu negocio."
+          subtitle={t('aiEmployees.subtitle')}
+          title={t('aiEmployees.title')}
+          description={t('aiEmployees.description')}
         />
 
         <AnimatedSection className="mb-16">
-          <div className="bg-gradient-to-r from-primary/10 to-secondary/10 rounded-2xl p-8 md:p-12">
+          <div className="bg-gradient-to-r from-primary-blue/10 to-secondary/10 rounded-2xl p-8 md:p-12">
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
               <div>
                 <h3 className="text-2xl font-heading font-bold mb-4 text-red-600">
-                  ❌ Asistentes AI Tradicionales
+                  ❌ {t('aiEmployees.traditionalTitle')}
                 </h3>
                 <ul className="space-y-3 text-gray-700">
                   <li className="flex items-start gap-2">
                     <span className="text-red-500 mt-1">•</span>
-                    <span>Responden preguntas simples</span>
+                    <span>{t('aiEmployees.traditional1')}</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="text-red-500 mt-1">•</span>
-                    <span>Requieren supervisión constante</span>
+                    <span>{t('aiEmployees.traditional2')}</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="text-red-500 mt-1">•</span>
-                    <span>Limitados a una sola función</span>
+                    <span>{t('aiEmployees.traditional3')}</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="text-red-500 mt-1">•</span>
-                    <span>No se integran con tus sistemas</span>
+                    <span>{t('aiEmployees.traditional4')}</span>
                   </li>
                 </ul>
               </div>
 
               <div>
                 <h3 className="text-2xl font-heading font-bold mb-4 text-secondary">
-                  ✓ Empleados AI de Mundológico
+                  ✓ {t('aiEmployees.mundologicoTitle')}
                 </h3>
                 <ul className="space-y-3 text-gray-700">
                   <li className="flex items-start gap-2">
                     <span className="text-secondary mt-1">•</span>
-                    <span>Ejecutan procesos completos end-to-end</span>
+                    <span>{t('aiEmployees.mundologico1')}</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="text-secondary mt-1">•</span>
-                    <span>Trabajan de forma autónoma 24/7</span>
+                    <span>{t('aiEmployees.mundologico2')}</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="text-secondary mt-1">•</span>
-                    <span>Multifuncionales y adaptables</span>
+                    <span>{t('aiEmployees.mundologico3')}</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="text-secondary mt-1">•</span>
-                    <span>Totalmente integrados con Make y Monday</span>
+                    <span>{t('aiEmployees.mundologico4')}</span>
                   </li>
                 </ul>
               </div>
@@ -101,7 +104,7 @@ export default function EmpleadosAISection() {
 
         <div className="text-center">
           <Button variant="primary" size="lg">
-            Descubre cómo implementar Empleados AI
+            {t('aiEmployees.cta')}
           </Button>
         </div>
       </div>

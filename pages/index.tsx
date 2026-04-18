@@ -8,6 +8,8 @@ import PropuestaValorSection from '@/components/sections/PropuestaValorSection'
 import ProcesoSection from '@/components/sections/ProcesoSection'
 import ServiciosSection from '@/components/sections/ServiciosSection'
 import CasosExitoSection from '@/components/sections/CasosExitoSection'
+import TestimonialsSection from '@/components/sections/TestimonialsSection'
+import BannerSection from '@/components/sections/BannerSection'
 import ContactoSection from '@/components/sections/ContactoSection'
 
 export default function Home() {
@@ -27,6 +29,8 @@ export default function Home() {
           <ProcesoSection />
           <ServiciosSection />
           <CasosExitoSection />
+          <TestimonialsSection />
+          <BannerSection />
           <ContactoSection />
         </main>
         <Footer />

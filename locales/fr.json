@@ -1,0 +1,206 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "services": "Services",
+    "aiEmployees": "Employés IA",
+    "successStories": "Cas de Succès",
+    "partners": "Partenaires",
+    "contact": "Contact",
+    "getStarted": "Commencer"
+  },
+  "hero": {
+    "title": "Automatisez votre entreprise avec",
+    "makeMonday": "Make.com et Monday.com",
+    "subtitle": "Optimisez vos processus avec l'intelligence artificielle et créez des Employés IA qui travaillent 24h/24 et 7j/7 pour votre entreprise",
+    "cta": "Planifier une consultation gratuite",
+    "secondaryCta": "Voir les cas de succès",
+    "stat1": "Heures économisées/semaine",
+    "stat2": "Réduction d'erreurs",
+    "stat3": "Employés IA actifs"
+  },
+  "value": {
+    "subtitle": "Avantages Compétitifs",
+    "title": "Pourquoi choisir Mundológico?",
+    "description": "Nous transformons la façon dont votre entreprise fonctionne, en fournissant des résultats mesurables dès le premier jour",
+    "benefit1Title": "Économisez du Temps",
+    "benefit1Desc": "Libérez jusqu'à 40 heures par semaine en automatisant les tâches répétitives avec votre équipe d'Employés IA",
+    "benefit2Title": "Intégration Totale",
+    "benefit2Desc": "Connectez tous vos outils dans un seul flux de travail sans friction ni complexité technique",
+    "benefit3Title": "Décisions Intelligentes",
+    "benefit3Desc": "Accédez aux données et aux analyses en temps réel pour prendre des décisions basées sur des informations précises",
+    "benefit4Title": "Évolutivité Illimitée",
+    "benefit4Desc": "Développez votre entreprise sans augmenter les coûts opérationnels ni la complexité de vos processus"
+  },
+  "aiEmployees": {
+    "subtitle": "L'évolution de l'automatisation",
+    "title": "Rencontrez vos nouveaux Employés IA",
+    "description": "Ils ne sont pas de simples assistants. Ce sont des employés numériques complets qui exécutent des tâches, prennent des décisions et travaillent 24h/24 et 7j/7 pour développer votre entreprise.",
+    "traditionalTitle": "Assistants IA Traditionnels",
+    "mundologicoTitle": "Employés IA de Mundológico",
+    "traditional1": "Répondent à des questions simples",
+    "traditional2": "Nécessitent une supervision constante",
+    "traditional3": "Limités à une seule fonction",
+    "traditional4": "Ne s'intègrent pas avec vos systèmes",
+    "mundologico1": "Exécutent des processus complets de bout en bout",
+    "mundologico2": "Travaillent de manière autonome 24h/24 et 7j/7",
+    "mundologico3": "Multifonctionnels et adaptables",
+    "mundologico4": "Entièrement intégrés avec Make et Monday",
+    "sales": {
+      "title": "Employé IA des Ventes",
+      "desc": "Qualification automatique des prospects, suivi 24h/24 et 7j/7, envoi de propositions personnalisées et mise à jour CRM en temps réel."
+    },
+    "operations": {
+      "title": "Employé IA des Opérations",
+      "desc": "Gestion intelligente des stocks, traitement automatique des commandes, coordination logistique et alertes proactives de stock."
+    },
+    "marketing": {
+      "title": "Employé IA du Marketing",
+      "desc": "Publication automatisée sur les réseaux sociaux, analyse des métriques en temps réel, segmentation d'audience et optimisation de campagnes."
+    },
+    "cta": "Découvrez comment implémenter les Employés IA"
+  },
+  "process": {
+    "subtitle": "Notre Processus",
+    "title": "Comment nous transformons votre entreprise",
+    "description": "Un processus éprouvé qui garantit des résultats exceptionnels",
+    "videoTitle": "Vidéo explicative du processus",
+    "comingSoon": "Prochainement",
+    "step1": "Analyse",
+    "step1Desc": "Nous identifions les opportunités d'automatisation dans vos processus",
+    "step2": "Conception",
+    "step2Desc": "Nous créons une stratégie personnalisée avec Make.com et Monday.com",
+    "step3": "Mise en œuvre",
+    "step3Desc": "Nous développons et intégrons les automatisations",
+    "step4": "Formation",
+    "step4Desc": "Nous formons votre équipe pour maximiser les avantages",
+    "step5": "Optimisation",
+    "step5Desc": "Nous améliorons continuellement sur la base de résultats réels"
+  },
+  "partners": {
+    "title": "Partenaires Technologiques",
+    "description": "Nous travaillons avec les meilleures plateformes du marché",
+    "silverPartner": "Partenaire Argent",
+    "certifiedPartner": "Partenaire Certifié",
+    "technologyPartner": "Partenaire Technologique"
+  },
+  "success": {
+    "subtitle": "Cas Réels",
+    "title": "Résultats Inspirants",
+    "description": "Entreprises qui ont déjà transformé leurs opérations avec notre aide",
+    "case1": {
+      "company": "RetailMax",
+      "industry": "Commerce de Détail & E-commerce",
+      "unit": "heures",
+      "description": "économisées par semaine dans la gestion des stocks et des commandes",
+      "testimonial": "L'automatisation avec Make et Monday nous a permis de multiplier par 3 sans augmenter le personnel opérationnel."
+    },
+    "case2": {
+      "company": "Digital Marketing Pro",
+      "industry": "Agence Numérique",
+      "unit": "%",
+      "description": "de réduction des erreurs manuelles dans les rapports",
+      "testimonial": "Les Employés IA gèrent nos rapports automatiquement. Maintenant, nous nous concentrons sur la stratégie pure."
+    },
+    "case3": {
+      "company": "TechStartup Inc",
+      "industry": "Technologie",
+      "unit": "x",
+      "description": "croissance sans augmenter l'équipe opérationnelle",
+      "testimonial": "Nous sommes passés de 100 à 300 clients en maintenant la même équipe grâce à l'automatisation intégrale."
+    },
+    "ceo": "PDG & Fondateur",
+    "viewMore": "Voir plus de cas de succès"
+  },
+  "contact": {
+    "subtitle": "Parlons-en",
+    "title": "Prêt à transformer votre entreprise?",
+    "description": "Planifiez une consultation gratuite et découvrez comment l'automatisation et les Employés IA peuvent révolutionner votre entreprise",
+    "nameLabel": "Nom complet",
+    "namePlaceholder": "Votre nom",
+    "companyLabel": "Entreprise",
+    "companyPlaceholder": "Nom de votre entreprise",
+    "emailLabel": "E-mail",
+    "emailPlaceholder": "votre@email.com",
+    "phoneLabel": "Téléphone (optionnel)",
+    "phonePlaceholder": "300 123 4567",
+    "serviceLabel": "Service d'intérêt",
+    "servicePlaceholder": "Sélectionner un service",
+    "messageLabel": "Message (optionnel)",
+    "messagePlaceholder": "Parlez-nous de votre projet...",
+    "required": "*",
+    "send": "Envoyer le message",
+    "sending": "Envoi...",
+    "success": "✓ Message envoyé! Nous vous contacterons bientôt.",
+    "errorName": "Le nom est requis",
+    "errorCompany": "L'entreprise est requise",
+    "errorEmail": "L'e-mail est requis",
+    "errorEmailInvalid": "E-mail invalide",
+    "infoTitle": "Informations de Contact",
+    "emailTitle": "E-mail",
+    "phoneTitle": "WhatsApp",
+    "scheduleTitle": "Heures d'ouverture",
+    "scheduleDays": "Lundi à Vendredi",
+    "scheduleHours": "9h00 - 18h00 (GMT-5)",
+    "whyTitle": "Pourquoi nous contacter?",
+    "why1": "Consultation gratuite de 30 minutes",
+    "why2": "Analyse personnalisée de vos processus",
+    "why3": "Proposition de valeur sans engagement",
+    "why4": "Réponse en moins de 24 heures",
+    "services": {
+      "make": "Automatisation Make.com",
+      "monday": "Implémentation Monday.com",
+      "integration": "Intégration Make + Monday",
+      "ai": "Amélioration avec IA",
+      "employees": "Employés IA",
+      "consulting": "Conseil général"
+    }
+  },
+  "banner": {
+    "subtitle": "Nous faisons évoluer le développement d'entreprise",
+    "title": "Automatisation Intelligente"
+  },
+  "testimonials": {
+    "subtitle": "Ce que disent nos clients",
+    "title": "Des résultats qui parlent d'eux-mêmes",
+    "description": "Des entreprises qui ont transformé leurs opérations avec nos solutions d'automatisation",
+    "testimonial1": {
+      "name": "Maria Gonzalez",
+      "position": "Directrice des Opérations",
+      "company": "TechStart Solutions",
+      "content": "Mundológico a complètement transformé nos processus. Ce qui prenait 3 jours se fait maintenant en quelques minutes. L'équipe d'Employés IA qu'ils ont mis en place travaille 24h/24 et 7j/7 sans erreur. Nous avons augmenté notre productivité de 350% en seulement 6 mois."
+    },
+    "testimonial2": {
+      "name": "Carlos Ramirez",
+      "position": "PDG",
+      "company": "Innovate Corp",
+      "content": "L'intégration entre Make.com et Monday.com qu'ils ont développée pour nous est impeccable. Notre équipe a maintenant une visibilité complète de tous les projets en temps réel. L'investissement s'est rentabilisé dès le premier trimestre."
+    },
+    "testimonial3": {
+      "name": "Ana Martinez",
+      "position": "Directrice Générale",
+      "company": "Growth Enterprises",
+      "content": "Incroyable niveau de personnalisation et de support. Les Employés IA gèrent tout, du service client aux rapports financiers. Nous avons réduit les coûts opérationnels de 60% tout en améliorant la qualité du service. Totalement recommandé."
+    }
+  },
+  "footer": {
+    "description": "Automatisation intelligente et Employés IA pour transformer votre entreprise",
+    "quickLinks": "Liens Rapides",
+    "services": "Services",
+    "newsletter": "Newsletter",
+    "newsletterDesc": "Recevez les dernières nouvelles sur l'automatisation et l'IA",
+    "emailPlaceholder": "Votre e-mail",
+    "subscribe": "S'abonner",
+    "certifications": "Certifications Make",
+    "rights": "Tous droits réservés",
+    "privacy": "Politique de Confidentialité",
+    "terms": "Termes et Conditions",
+    "legal": "Avis Légal",
+    "home": "Accueil",
+    "successStories": "Cas de Succès",
+    "blog": "Blog",
+    "makeAutomation": "Automatisation Make.com",
+    "mondayImplementation": "Implémentation Monday.com",
+    "aiEmployees": "Employés IA",
+    "aiIntegration": "Intégration IA"
+  }
+}

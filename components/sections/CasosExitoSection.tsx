@@ -3,6 +3,7 @@ import SectionTitle from '@/components/ui/SectionTitle'
 import AnimatedSection from '@/components/ui/AnimatedSection'
 import { motion } from 'framer-motion'
 import { useEffect, useState } from 'react'
+import { useLanguage } from '@/lib/i18n/LanguageContext'
 
 function AnimatedCounter({ target, suffix = '' }: { target: number; suffix?: string }) {
   const [count, setCount] = useState(0)
@@ -30,30 +31,32 @@ function AnimatedCounter({ target, suffix = '' }: { target: number; suffix?: str
 }
 
 export default function CasosExitoSection() {
+  const { t } = useLanguage()
+  
   const casos = [
     {
-      empresa: 'RetailMax',
-      industria: 'Retail & E-commerce',
+      empresa: t('success.case1.company'),
+      industria: t('success.case1.industry'),
       metrica: 35,
-      unidad: 'horas',
-      descripcion: 'ahorradas por semana en gestión de inventario y pedidos',
-      testimonio: 'La automatización con Make y Monday nos permitió escalar 3x sin aumentar personal operativo.',
+      unidad: t('success.case1.unit'),
+      descripcion: t('success.case1.description'),
+      testimonio: t('success.case1.testimonial'),
     },
     {
-      empresa: 'Digital Marketing Pro',
-      industria: 'Agencia Digital',
+      empresa: t('success.case2.company'),
+      industria: t('success.case2.industry'),
       metrica: 90,
-      unidad: '%',
-      descripcion: 'de reducción en errores manuales de reportes',
-      testimonio: 'Los Empleados AI gestionan nuestros reportes automáticamente. Ahora nos enfocamos en estrategia pura.',
+      unidad: t('success.case2.unit'),
+      descripcion: t('success.case2.description'),
+      testimonio: t('success.case2.testimonial'),
     },
     {
-      empresa: 'TechStartup Inc',
-      industria: 'Tecnología',
+      empresa: t('success.case3.company'),
+      industria: t('success.case3.industry'),
       metrica: 3,
-      unidad: 'x',
-      descripcion: 'crecimiento sin aumentar equipo operativo',
-      testimonio: 'Crecimos de 100 a 300 clientes manteniendo el mismo equipo gracias a la automatización integral.',
+      unidad: t('success.case3.unit'),
+      descripcion: t('success.case3.description'),
+      testimonio: t('success.case3.testimonial'),
     },
   ]
 
@@ -61,9 +64,9 @@ export default function CasosExitoSection() {
     <section id="casos-exito" className="section-padding bg-gradient-to-br from-neutral-light to-white">
       <div className="container-custom">
         <SectionTitle
-          subtitle="Casos reales"
-          title="Resultados que Inspiran"
-          description="Empresas que ya transformaron sus operaciones con nuestra ayuda"
+          subtitle={t('success.subtitle')}
+          title={t('success.title')}
+          description={t('success.description')}
         />
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
@@ -73,7 +76,7 @@ export default function CasosExitoSection() {
                 whileHover={{ y: -8 }}
                 className="bg-white rounded-xl shadow-lg overflow-hidden h-full"
               >
-                <div className="bg-gradient-to-br from-primary to-secondary p-6 text-white">
+                <div className="bg-gradient-brand p-6 text-white">
                   <div className="flex items-center gap-2 mb-2">
                     <TrendingUp size={20} />
                     <span className="text-sm font-semibold opacity-90">{caso.industria}</span>
@@ -88,11 +91,11 @@ export default function CasosExitoSection() {
                 <div className="p-6">
                   <p className="text-gray-700 italic mb-4">"{caso.testimonio}"</p>
                   <div className="flex items-center gap-3">
-                    <div className="w-10 h-10 bg-gradient-to-br from-primary/20 to-secondary/20 rounded-full flex items-center justify-center">
-                      <span className="text-primary font-bold">{caso.empresa.charAt(0)}</span>
+                    <div className="w-10 h-10 bg-gradient-to-br from-primary-blue/20 to-secondary/20 rounded-full flex items-center justify-center">
+                      <span className="text-primary-blue font-bold">{caso.empresa.charAt(0)}</span>
                     </div>
                     <div>
-                      <div className="font-semibold text-sm">CEO & Founder</div>
+                      <div className="font-semibold text-sm">{t('success.ceo')}</div>
                       <div className="text-xs text-gray-500">{caso.empresa}</div>
                     </div>
                   </div>
@@ -107,9 +110,9 @@ export default function CasosExitoSection() {
             href="#contacto"
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
-            className="inline-flex items-center gap-2 text-primary font-semibold text-lg hover:text-blue-600 transition-colors"
+            className="inline-flex items-center gap-2 text-primary-blue font-semibold text-lg hover:text-primary-purple transition-colors"
           >
-            Ver más casos de éxito
+            {t('success.viewMore')}
             <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
             </svg>

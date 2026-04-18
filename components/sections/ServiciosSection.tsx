@@ -63,24 +63,13 @@ export default function ServiciosSection() {
                   title={servicio.title}
                   description={servicio.description}
                   icon={servicio.icon}
+                  features={servicio.features}
                   variant={servicio.featured ? 'featured' : 'default'}
                   cta={{
                     text: 'Más información',
                     onClick: () => console.log(`Ver más: ${servicio.title}`),
                   }}
                 />
-                <div className="mt-4 px-6 pb-6">
-                  <ul className="space-y-2">
-                    {servicio.features.map((feature) => (
-                      <li key={feature} className="flex items-center gap-2 text-sm text-gray-600">
-                        <svg className="w-4 h-4 text-secondary" fill="currentColor" viewBox="0 0 20 20">
-                          <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
-                        </svg>
-                        {feature}
-                      </li>
-                    ))}
-                  </ul>
-                </div>
               </div>
             </AnimatedSection>
           ))}

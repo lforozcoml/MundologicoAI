@@ -26,7 +26,7 @@ export default function SectionTitle({
       className={`max-w-3xl mb-12 ${alignment} ${className}`}
     >
       {subtitle && (
-        <p className="text-primary font-semibold text-sm uppercase tracking-wider mb-2">
+        <p className="text-primary-blue font-semibold text-sm uppercase tracking-wider mb-2">
           {subtitle}
         </p>
       )}

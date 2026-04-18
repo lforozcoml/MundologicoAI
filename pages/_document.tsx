@@ -5,8 +5,8 @@ export default function Document() {
     <Html lang="es">
       <Head>
         <meta charSet="utf-8" />
-        <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-        <link rel="alternate icon" href="/favicon.ico" />
+        <link rel="icon" type="image/png" href="/favicon.png" />
+        <link rel="apple-touch-icon" href="/favicon.png" />
         <meta name="theme-color" content="#1E88E5" />
         <meta name="description" content="Mundológico - Agencia especializada en automatización inteligente con Make.com, Monday.com e Inteligencia Artificial. Descubre el poder de los Empleados AI." />
         <meta name="keywords" content="automatización, IA, Make.com, Monday.com, Empleados AI, inteligencia artificial, automatización empresarial" />

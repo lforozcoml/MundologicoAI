@@ -1,0 +1,206 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "services": "Servicios",
+    "aiEmployees": "Empleados AI",
+    "successStories": "Casos de Éxito",
+    "partners": "Partners",
+    "contact": "Contacto",
+    "getStarted": "Comenzar"
+  },
+  "hero": {
+    "title": "Automatiza tu negocio con",
+    "makeMonday": "Make.com y Monday.com",
+    "subtitle": "Potencia tus procesos con inteligencia artificial y crea Empleados AI que trabajan 24/7 para tu empresa",
+    "cta": "Agenda una consulta gratuita",
+    "secondaryCta": "Ver casos de éxito",
+    "stat1": "Horas ahorradas/semana",
+    "stat2": "Reducción de errores",
+    "stat3": "Empleados AI activos"
+  },
+  "value": {
+    "subtitle": "Ventajas competitivas",
+    "title": "¿Por qué elegir Mundológico?",
+    "description": "Transformamos la forma en que tu empresa opera, entregando resultados medibles desde el primer día",
+    "benefit1Title": "Ahorra Tiempo",
+    "benefit1Desc": "Libera hasta 40 horas semanales automatizando tareas repetitivas con tu equipo de Empleados AI",
+    "benefit2Title": "Integración Total",
+    "benefit2Desc": "Conecta todas tus herramientas en un solo flujo de trabajo sin fricción ni complejidad técnica",
+    "benefit3Title": "Decisiones Inteligentes",
+    "benefit3Desc": "Accede a datos y análisis en tiempo real para tomar decisiones basadas en información precisa",
+    "benefit4Title": "Escalabilidad Sin Límites",
+    "benefit4Desc": "Crece tu negocio sin aumentar costos operativos ni complejidad en tus procesos"
+  },
+  "aiEmployees": {
+    "subtitle": "La evolución de la automatización",
+    "title": "Conoce a tus Nuevos Empleados AI",
+    "description": "No son simples asistentes. Son empleados digitales completos que ejecutan tareas, toman decisiones y trabajan 24/7 para hacer crecer tu negocio.",
+    "traditionalTitle": "Asistentes AI Tradicionales",
+    "mundologicoTitle": "Empleados AI de Mundológico",
+    "traditional1": "Responden preguntas simples",
+    "traditional2": "Requieren supervisión constante",
+    "traditional3": "Limitados a una sola función",
+    "traditional4": "No se integran con tus sistemas",
+    "mundologico1": "Ejecutan procesos completos end-to-end",
+    "mundologico2": "Trabajan de forma autónoma 24/7",
+    "mundologico3": "Multifuncionales y adaptables",
+    "mundologico4": "Totalmente integrados con Make y Monday",
+    "sales": {
+      "title": "Empleado AI de Ventas",
+      "desc": "Calificación automática de leads, seguimiento 24/7 de prospectos, envío de propuestas personalizadas y actualización de CRM en tiempo real."
+    },
+    "operations": {
+      "title": "Empleado AI de Operaciones",
+      "desc": "Gestión inteligente de inventarios, procesamiento de pedidos automático, coordinación de logística y alertas proactivas de stock."
+    },
+    "marketing": {
+      "title": "Empleado AI de Marketing",
+      "desc": "Publicación automatizada en redes sociales, análisis de métricas en tiempo real, segmentación de audiencias y optimización de campañas."
+    },
+    "cta": "Descubre cómo implementar Empleados AI"
+  },
+  "process": {
+    "subtitle": "Nuestro Proceso",
+    "title": "Cómo transformamos tu empresa",
+    "description": "Un proceso probado que garantiza resultados excepcionales",
+    "videoTitle": "Video explicativo del proceso",
+    "comingSoon": "Próximamente",
+    "step1": "Análisis",
+    "step1Desc": "Identificamos oportunidades de automatización en tus procesos",
+    "step2": "Diseño",
+    "step2Desc": "Creamos una estrategia personalizada con Make.com y Monday.com",
+    "step3": "Implementación",
+    "step3Desc": "Desarrollamos e integramos las automatizaciones",
+    "step4": "Capacitación",
+    "step4Desc": "Entrenamos a tu equipo para maximizar los beneficios",
+    "step5": "Optimización",
+    "step5Desc": "Mejoramos continuamente basados en resultados reales"
+  },
+  "partners": {
+    "title": "Partners Tecnológicos",
+    "description": "Trabajamos con las mejores plataformas del mercado",
+    "silverPartner": "Silver Partner",
+    "certifiedPartner": "Partner Certificado",
+    "technologyPartner": "Technology Partner"
+  },
+  "success": {
+    "subtitle": "Casos reales",
+    "title": "Resultados que Inspiran",
+    "description": "Empresas que ya transformaron sus operaciones con nuestra ayuda",
+    "case1": {
+      "company": "RetailMax",
+      "industry": "Retail & E-commerce",
+      "unit": "horas",
+      "description": "ahorradas por semana en gestión de inventario y pedidos",
+      "testimonial": "La automatización con Make y Monday nos permitió escalar 3x sin aumentar personal operativo."
+    },
+    "case2": {
+      "company": "Digital Marketing Pro",
+      "industry": "Agencia Digital",
+      "unit": "%",
+      "description": "de reducción en errores manuales de reportes",
+      "testimonial": "Los Empleados AI gestionan nuestros reportes automáticamente. Ahora nos enfocamos en estrategia pura."
+    },
+    "case3": {
+      "company": "TechStartup Inc",
+      "industry": "Tecnología",
+      "unit": "x",
+      "description": "crecimiento sin aumentar equipo operativo",
+      "testimonial": "Crecimos de 100 a 300 clientes manteniendo el mismo equipo gracias a la automatización integral."
+    },
+    "ceo": "CEO & Founder",
+    "viewMore": "Ver más casos de éxito"
+  },
+  "contact": {
+    "subtitle": "Hablemos",
+    "title": "¿Listo para transformar tu negocio?",
+    "description": "Agenda una consulta gratuita y descubre cómo la automatización y los Empleados AI pueden revolucionar tu empresa",
+    "nameLabel": "Nombre completo",
+    "namePlaceholder": "Tu nombre",
+    "companyLabel": "Empresa",
+    "companyPlaceholder": "Nombre de tu empresa",
+    "emailLabel": "Email",
+    "emailPlaceholder": "tu@email.com",
+    "phoneLabel": "Teléfono (opcional)",
+    "phonePlaceholder": "300 123 4567",
+    "serviceLabel": "Servicio de interés",
+    "servicePlaceholder": "Selecciona un servicio",
+    "messageLabel": "Mensaje (opcional)",
+    "messagePlaceholder": "Cuéntanos sobre tu proyecto...",
+    "required": "*",
+    "send": "Enviar mensaje",
+    "sending": "Enviando...",
+    "success": "✓ ¡Mensaje enviado! Te contactaremos pronto.",
+    "errorName": "El nombre es requerido",
+    "errorCompany": "La empresa es requerida",
+    "errorEmail": "El email es requerido",
+    "errorEmailInvalid": "Email inválido",
+    "infoTitle": "Información de Contacto",
+    "emailTitle": "Email",
+    "phoneTitle": "WhatsApp",
+    "scheduleTitle": "Horario de atención",
+    "scheduleDays": "Lunes a Viernes",
+    "scheduleHours": "9:00 AM - 6:00 PM (GMT-5)",
+    "whyTitle": "¿Por qué contactarnos?",
+    "why1": "Consulta gratuita de 30 minutos",
+    "why2": "Análisis personalizado de tus procesos",
+    "why3": "Propuesta de valor sin compromiso",
+    "why4": "Respuesta en menos de 24 horas",
+    "services": {
+      "make": "Automatización Make.com",
+      "monday": "Implementación Monday.com",
+      "integration": "Integración Make + Monday",
+      "ai": "Potenciación con IA",
+      "employees": "Empleados AI",
+      "consulting": "Consultoría general"
+    }
+  },
+  "banner": {
+    "subtitle": "Evolucionamos el desarrollo empresarial",
+    "title": "Automatización Inteligente"
+  },
+  "testimonials": {
+    "subtitle": "Lo que dicen nuestros clientes",
+    "title": "Resultados que hablan por sí mismos",
+    "description": "Empresas que han transformado sus operaciones con nuestras soluciones de automatización",
+    "testimonial1": {
+      "name": "María González",
+      "position": "Directora de Operaciones",
+      "company": "TechStart Solutions",
+      "content": "Mundológico transformó completamente nuestros procesos. Lo que antes tomaba 3 días ahora se hace en minutos. El equipo de Empleados AI que implementaron trabaja 24/7 sin errores. Hemos aumentado nuestra productividad un 350% en solo 6 meses."
+    },
+    "testimonial2": {
+      "name": "Carlos Ramírez",
+      "position": "CEO",
+      "company": "Innovate Corp",
+      "content": "La integración entre Make.com y Monday.com que desarrollaron para nosotros es impecable. Nuestro equipo ahora tiene visibilidad total de todos los proyectos en tiempo real. La inversión se pagó sola en el primer trimestre."
+    },
+    "testimonial3": {
+      "name": "Ana Martínez",
+      "position": "Gerente General",
+      "company": "Growth Enterprises",
+      "content": "Increíble el nivel de personalización y soporte. Los Empleados AI manejan desde atención al cliente hasta reportes financieros. Hemos reducido costos operativos en 60% mientras mejoramos la calidad del servicio. Totalmente recomendado."
+    }
+  },
+  "footer": {
+    "description": "Automatización inteligente y Empleados AI para transformar tu negocio",
+    "quickLinks": "Enlaces Rápidos",
+    "services": "Servicios",
+    "newsletter": "Newsletter",
+    "newsletterDesc": "Recibe las últimas novedades en automatización e IA",
+    "emailPlaceholder": "Tu email",
+    "subscribe": "Suscribirse",
+    "certifications": "Certificaciones Make",
+    "rights": "Todos los derechos reservados",
+    "privacy": "Política de Privacidad",
+    "terms": "Términos y Condiciones",
+    "legal": "Aviso Legal",
+    "home": "Inicio",
+    "successStories": "Casos de Éxito",
+    "blog": "Blog",
+    "makeAutomation": "Automatización Make.com",
+    "mondayImplementation": "Implementación Monday.com",
+    "aiEmployees": "Empleados AI",
+    "aiIntegration": "Integración IA"
+  }
+}

@@ -25,9 +25,15 @@ export default function Button({
   const baseStyles = 'inline-flex items-center justify-center gap-2 font-medium rounded-lg transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-offset-2'
   
   const variants = {
-    primary: 'bg-primary text-white hover:bg-blue-600 focus:ring-primary',
-    secondary: 'bg-secondary text-white hover:bg-green-600 focus:ring-secondary',
-    outline: 'border-2 border-primary text-primary hover:bg-primary hover:text-white focus:ring-primary'
+    primary: disabled 
+      ? 'bg-gray-400 text-white cursor-not-allowed' 
+      : 'bg-gradient-brand text-white hover:opacity-90 focus:ring-primary-blue shadow-lg shadow-primary-blue/30',
+    secondary: disabled 
+      ? 'bg-gray-400 text-white cursor-not-allowed' 
+      : 'bg-secondary text-white hover:opacity-90 focus:ring-secondary shadow-lg shadow-secondary/30',
+    outline: disabled 
+      ? 'border-2 border-gray-400 text-gray-400 cursor-not-allowed' 
+      : 'border-2 border-primary text-primary hover:bg-primary hover:text-white focus:ring-primary'
   }
   
   const sizes = {
